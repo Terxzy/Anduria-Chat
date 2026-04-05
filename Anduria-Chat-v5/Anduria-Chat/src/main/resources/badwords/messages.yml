@@ -1,0 +1,10 @@
+# =============================================
+#    Anduria-Chat | badwords/messages.yml
+# =============================================
+messages:
+  # Sent to the player who used a blocked word
+  blocked-message: "&cNepiš zakázaná slova v chatu."
+
+  # Sent to all staff with anduria.chat.badwords.alert permission
+  # Placeholders: %player%, %word%, %message%
+  staff-alert: "&c[BadWords] &f%player% &7použil slovo &c'%word%' &7ve zprávě: &f%message%"

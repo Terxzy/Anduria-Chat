@@ -1,0 +1,24 @@
+# =============================================
+#      Anduria-Chat | badwords/badwords.yml
+# =============================================
+# Bad Words filter configuration.
+#
+# mode:
+#   CONTAINS — blocks if the message contains the word anywhere (e.g. "badword" inside "prefix_badword_suffix")
+#   EXACT    — blocks only if a standalone word (whitespace-delimited) matches exactly
+#
+# whitelist — words that are NEVER blocked, even if they match a bad word pattern
+
+badwords:
+  enabled: true
+  mode: "CONTAINS"
+
+  blocked:
+    - "slovo1"
+    - "slovo2"
+    - "slovo3"
+    - "badword"
+
+  whitelist:
+    - "neco"
+    - "klasik"

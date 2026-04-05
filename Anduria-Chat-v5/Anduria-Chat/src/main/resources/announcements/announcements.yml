@@ -1,0 +1,61 @@
+# =============================================
+#  Anduria-Chat | announcements/announcements.yml
+# =============================================
+# Define unlimited announcement groups here.
+# Each announcement runs independently on its own interval.
+#
+# Fields:
+#   enabled   - Whether this announcement is active
+#   interval  - Repeat interval in SECONDS
+#   sound     - Optional sound played to all players
+#     enabled - Whether to play the sound
+#     type    - Bukkit Sound name (e.g. ENTITY_EXPERIENCE_ORB_PICKUP)
+#     volume  - Sound volume (0.0 - 2.0)
+#     pitch   - Sound pitch  (0.5 - 2.0)
+#   messages  - List of lines to broadcast (empty string = blank line)
+
+announcements:
+
+  discord:
+    enabled: true
+    interval: 300
+
+    sound:
+      enabled: true
+      type: "ENTITY_EXPERIENCE_ORB_PICKUP"
+      volume: 1.0
+      pitch: 1.0
+
+    messages:
+      - ""
+      - "  &#5865F2&lDiscord &8• &fdiscord.gg/example"
+      - "  &7Připoj se k naší komunitě ještě dnes!"
+      - ""
+
+  store:
+    enabled: true
+    interval: 600
+
+    sound:
+      enabled: false
+
+    messages:
+      - ""
+      - "  &#00FF88&lObchod &8• &fstore.example.net"
+      - "  &7Nakupuj ranky, kosmetiku a další!"
+      - ""
+
+  website:
+    enabled: false
+    interval: 450
+
+    sound:
+      enabled: true
+      type: "BLOCK_NOTE_BLOCK_PLING"
+      volume: 0.8
+      pitch: 1.2
+
+    messages:
+      - ""
+      - "  &#FFD700&lWeb &8• &fwww.example.net"
+      - ""

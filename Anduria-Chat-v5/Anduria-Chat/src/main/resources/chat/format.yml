@@ -1,0 +1,21 @@
+# =============================================
+#       Anduria-Chat | chat/format.yml
+# =============================================
+# Chat format configuration.
+#
+# Supported placeholders:
+#   %player%      - Player's name
+#   %message%     - The chat message
+#   %world%       - Player's current world
+#   %prefix%      - Player's prefix (Vault)
+#   %suffix%      - Player's suffix (Vault)
+#   %vault_rank%  - Player's primary group (Vault)
+#
+# Color formats:
+#   &a            - Legacy color code (green)
+#   #RRGGBB       - Hex color (e.g. #FF5733)
+#   &#RRGGBB      - Hex color alternative (e.g. &#FF5733)
+
+chat:
+  enabled: true
+  format: "&#00AAFF[%vault_rank%] &f%player% &8» &f%message%"

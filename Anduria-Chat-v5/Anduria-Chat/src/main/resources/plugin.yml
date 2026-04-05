@@ -1,0 +1,56 @@
+name: Anduria-Chat
+version: '${project.version}'
+main: me.anduria.chat.AnduriaChat
+api-version: '1.21'
+authors:
+  - Anduria
+
+description: Advanced chat plugin for Anduria network
+
+softdepend:
+  - Vault
+  - PlaceholderAPI
+  - LuckPerms
+
+commands:
+  anduriachat:
+    description: Main command for Anduria-Chat plugin
+    usage: /<command> reload
+    aliases:
+      - ac
+    permission: anduria.chat.reload
+  chatgame:
+    description: Start or stop a chat mini-game manually
+    usage: /<command> start <type> | stop
+    aliases:
+      - cg
+    permission: anduria.chat.chatgames.start
+
+permissions:
+  anduria.chat.reload:
+    description: Allows reloading the Anduria-Chat plugin
+    default: op
+
+  anduria.chat.chatgames.start:
+    description: Allows starting and stopping chat games via command
+    default: op
+
+  anduria.chat.chatgames.staff:
+    description: Can participate in ChatGames and win (answers count)
+    default: op
+
+  anduria.chat.chatgames.bypass:
+    description: Answers are ignored in ChatGames (testing/spectator mode)
+    default: op
+
+  anduria.chat.badwords.bypass:
+    description: Bypasses the bad words filter entirely
+    default: op
+
+  anduria.chat.badwords.alert:
+    description: Receives staff alerts when a bad word is used in chat
+    default: op
+
+  anduria.chat.command.teamspeak:
+    description: Allows using the TeamSpeak custom command
+    default: false

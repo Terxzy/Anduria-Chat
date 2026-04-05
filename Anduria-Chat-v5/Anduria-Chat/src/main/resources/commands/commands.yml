@@ -1,0 +1,57 @@
+# =============================================
+#      Anduria-Chat | commands/commands.yml
+# =============================================
+# Define unlimited custom commands here.
+# Commands are registered dynamically on startup and reload.
+#
+# Fields:
+#   aliases    - List of command names (first = primary name)
+#   permission - Required permission (empty = everyone can use)
+#   messages   - Lines sent to the player when they run the command
+
+commands:
+
+  discord:
+    aliases:
+      - "discord"
+      - "dc"
+    permission: ""
+    messages:
+      - ""
+      - "  &#5865F2&lDiscord server"
+      - "  &8» &fdiscord.gg/example"
+      - ""
+
+  store:
+    aliases:
+      - "store"
+      - "shop"
+      - "obchod"
+    permission: ""
+    messages:
+      - ""
+      - "  &#00FF88&lObchod"
+      - "  &8» &fstore.example.net"
+      - ""
+
+  teamspeak:
+    aliases:
+      - "ts"
+      - "teamspeak"
+    permission: "anduria.chat.command.teamspeak"
+    messages:
+      - ""
+      - "  &9&lTeamSpeak"
+      - "  &8» &fts.example.net"
+      - ""
+
+  website:
+    aliases:
+      - "web"
+      - "website"
+    permission: ""
+    messages:
+      - ""
+      - "  &#FFD700&lWebové stránky"
+      - "  &8» &fwww.example.net"
+      - ""

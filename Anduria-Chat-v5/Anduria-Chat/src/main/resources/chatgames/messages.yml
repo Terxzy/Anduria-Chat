@@ -1,0 +1,73 @@
+# =============================================
+#    Anduria-Chat | chatgames/messages.yml
+# =============================================
+# Všechny zprávy pro ChatGames systém.
+# Každá zpráva je LIST řádků — přidej kolik chceš řádků.
+# Prázdný string "" = prázdný řádek.
+# Podporuje &x, #RRGGBB, &#RRGGBB.
+
+messages:
+  # --- Příkazové zprávy ---
+  no-permission:
+    - "&cNemáš oprávnění použít tento příkaz."
+
+  already-running:
+    - "&cPrávě již běží jiná chat hra. Počkej na konec."
+
+  invalid-game:
+    - "&cNeplatný typ hry."
+    - "&7Dostupné typy: &fmath&7, &fguess-word&7, &fcopy-text&7, &fscrambled&7, &fhidden-word&7."
+
+  started:
+    - "&aSpustil jsi chat hru: &f%type%"
+
+  stopped:
+    - "&aÚspěšně jsi zastavil aktuální chat hru."
+
+  no-game-running:
+    - "&cŽádná chat hra momentálně neběží."
+
+  # --- Herní flow (broadcast všem hráčům) ---
+  winner:
+    - ""
+    - "  &#FFD700&l» &#FFD700%player% &#FFD700vyhrál chat hru! &8(&7%type%&8)"
+    - ""
+
+  timeout:
+    - "&c&l» &cNikdo neodpověděl včas."
+    - "&7Správná odpověď byla: &f%answer%"
+
+  game-stopped:
+    - "&c&l» &cChat hra byla zastavena."
+
+  # --- Formáty otázek (multi-line, placeholders se nahrazují automaticky) ---
+
+  math-question:
+    - ""
+    - "&#00AAFF&l[ChatGame] &#00AAFFMatematika! Kolik je &#00FF88%question%&#00AAFF?"
+    - "&7Napiš výsledek do chatu."
+    - ""
+
+  guess-word-question:
+    - ""
+    - "&#00AAFF&l[ChatGame] &#00AAFFUhádni slovo: &f%hint%"
+    - "&7Napiš správné slovo do chatu."
+    - ""
+
+  copy-text-question:
+    - ""
+    - "&#00AAFF&l[ChatGame] &#00AAFFPřepiš přesně: &f%text%"
+    - "&7Pozor na velikost písmen — musí být přesná shoda!"
+    - ""
+
+  scrambled-question:
+    - ""
+    - "&#00AAFF&l[ChatGame] &#00AAFFRozházená písmena: &#FFD700%scrambled%"
+    - "&7Uhádni, jaké bylo původní slovo."
+    - ""
+
+  hidden-word-question:
+    - ""
+    - "&#00AAFF&l[ChatGame] &#00AAFFSkryté slovo: &#FFD700%hidden%"
+    - "&7Doplň chybějící písmena a napiš celé slovo do chatu."
+    - ""

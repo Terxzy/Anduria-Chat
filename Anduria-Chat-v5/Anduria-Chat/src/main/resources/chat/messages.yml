@@ -1,0 +1,9 @@
+# =============================================
+#      Anduria-Chat | chat/messages.yml
+# =============================================
+# All plugin messages. Supports &x and #RGB colors.
+
+messages:
+  no-permission: "&cNemáš oprávnění použít tento příkaz."
+  reload: "&aPlugin &eAnduria-Chat &abyl úspěšně reloadnut."
+  unknown-command: "&cNeznámý příkaz. Použij &e/ac reload&c."

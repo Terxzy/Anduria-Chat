@@ -1,0 +1,28 @@
+# =============================================
+#     Anduria-Chat | chatgames/rewards.yml
+# =============================================
+# Rewards given to the winner of each chat game.
+# One reward is selected randomly based on 'chance' (weighted, does not need to sum to 100).
+# Commands are executed as CONSOLE. Use %player% for the winner's name.
+
+rewards:
+  reward-1:
+    chance: 50.0
+    messages:
+      - "&aVyhrál jsi &6100 coinů&a!"
+    commands:
+      - "eco give %player% 100"
+
+  reward-2:
+    chance: 30.0
+    messages:
+      - "&bVyhrál jsi &dcrate key&b!"
+    commands:
+      - "crate give %player% vote 1"
+
+  reward-3:
+    chance: 20.0
+    messages:
+      - "&#FFD700Vyhrál jsi VIP na 1 den!"
+    commands:
+      - "lp user %player% parent addtemp vip 1d"

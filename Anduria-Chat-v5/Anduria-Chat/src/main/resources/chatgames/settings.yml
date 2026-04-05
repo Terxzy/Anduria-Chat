@@ -1,0 +1,20 @@
+# =============================================
+#    Anduria-Chat | chatgames/settings.yml
+# =============================================
+# Global settings for the ChatGames system.
+
+chatgames:
+  enabled: true
+
+  # If true, automatically starts a random game after one ends.
+  # If false, games only start via /chatgame start <type>.
+  auto-repeat: false
+
+  # Seconds between auto-repeat games (only when auto-repeat: true).
+  interval: 300
+
+  # Seconds before a game times out if nobody answers.
+  timeout: 60
+
+  # If true, correct answers are hidden from chat (other players won't see them).
+  hide-answer: true

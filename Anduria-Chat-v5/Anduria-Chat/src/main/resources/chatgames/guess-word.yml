@@ -1,0 +1,16 @@
+# =============================================
+#   Anduria-Chat | chatgames/guess-word.yml
+# =============================================
+guess-word:
+  enabled: true
+  words:
+    - "minecraft"
+    - "diamond"
+    - "survival"
+    - "creeper"
+    - "enderman"
+    - "skeleton"
+    - "redstone"
+    - "crafting"
+    - "enchanting"
+    - "nether"

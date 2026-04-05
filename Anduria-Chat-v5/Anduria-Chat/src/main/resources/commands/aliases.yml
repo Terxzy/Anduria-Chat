@@ -1,0 +1,7 @@
+# =============================================
+#      Anduria-Chat | commands/aliases.yml
+# =============================================
+# Reserved for future alias management.
+# Command aliases are defined directly in commands.yml.
+
+aliases: {}

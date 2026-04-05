@@ -1,0 +1,19 @@
+# =============================================
+#   Anduria-Chat | chatgames/hidden-word.yml
+# =============================================
+hidden-word:
+  enabled: true
+  # How many characters to hide (random between min and max)
+  min-hidden: 2
+  max-hidden: 4
+  words:
+    - "minecraft"
+    - "diamond"
+    - "survival"
+    - "creeper"
+    - "enderman"
+    - "skeleton"
+    - "redstone"
+    - "crafting"
+    - "nether"
+    - "enchanting"

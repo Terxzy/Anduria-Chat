@@ -1,0 +1,11 @@
+# =============================================
+#      Anduria-Chat | chatgames/math.yml
+# =============================================
+math:
+  enabled: true
+  min-number: 1
+  max-number: 100
+  operators:
+    - "+"
+    - "-"
+    - "*"

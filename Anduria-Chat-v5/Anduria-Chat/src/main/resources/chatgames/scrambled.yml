@@ -1,0 +1,18 @@
+# =============================================
+#    Anduria-Chat | chatgames/scrambled.yml
+# =============================================
+scrambled:
+  enabled: true
+  words:
+    - "minecraft"
+    - "diamond"
+    - "survival"
+    - "creeper"
+    - "enderman"
+    - "skeleton"
+    - "redstone"
+    - "crafting"
+    - "nether"
+    - "blaze"
+    - "spider"
+    - "zombie"

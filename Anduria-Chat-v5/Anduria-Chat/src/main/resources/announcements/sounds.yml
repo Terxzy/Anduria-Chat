@@ -1,0 +1,9 @@
+# =============================================
+#    Anduria-Chat | announcements/sounds.yml
+# =============================================
+# Global sound defaults for announcements.
+# Per-announcement sounds override these values.
+
+defaults:
+  volume: 1.0
+  pitch: 1.0

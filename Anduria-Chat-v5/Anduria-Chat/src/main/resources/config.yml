@@ -1,0 +1,9 @@
+# =============================================
+#         Anduria-Chat | config.yml
+# =============================================
+# Main configuration file. Specific settings
+# are in subdirectory config files.
+
+# Plugin settings
+plugin:
+  debug: false

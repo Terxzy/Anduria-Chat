@@ -1,0 +1,13 @@
+# =============================================
+#    Anduria-Chat | chatgames/copy-text.yml
+# =============================================
+copy-text:
+  enabled: true
+  texts:
+    - "Anduria Network"
+    - "Java 21"
+    - "PaperMC 1.21"
+    - "Anduria Chat Plugin"
+    - "Survival Minecraft"
+    - "Diamond Sword"
+    - "Creeper Aw Man"
